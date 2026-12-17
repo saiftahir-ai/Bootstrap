@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap Forms Project</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: Arial, sans-serif;
+        }
+
+        .main-heading {
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        .form-card {
+            border: none;
+            border-radius: 12px;
+        }
+
+        .form-card .card-body {
+            padding: 30px;
+        }
+
+        .section-heading {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .form-control,
+        .form-select {
+            padding: 11px;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            box-shadow: none;
+        }
+
+        .submit-btn {
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        .project-footer {
+            background-color: #212529;
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                Xenoriq Labs
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#login">
+                            Login
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#registration">
+                            Register
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="container py-5">
+
+        <div class="text-center mb-5">
+
+            <h1 class="main-heading">
+                Bootstrap Forms Project
+            </h1>
+
+            <p class="text-muted">
+                Login, Registration and Contact Forms
+            </p>
+
+            <p class="text-secondary small">
+                Learning Bootstrap 5 | Xenoriq Labs
+            </p>
+
+        </div>
+
+
+        <!-- 1. LOGIN FORM -->
+
+        <section id="login" class="mb-5">
+
+            <h2 class="section-heading text-center">
+                1. Login Form
+            </h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-md-8 col-lg-5">
+
+                    <div class="card form-card shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3 class="text-center mb-4">
+                                Welcome Back!
+                            </h3>
+
+                            <p class="text-center text-muted">
+                                Login to your account
+                            </p>
+
+                            <form class="needs-validation" id="loginForm" novalidate>
+
+                                <!-- Email -->
+
+                                <div class="form-floating mb-3">
+
+                                    <input type="email" class="form-control" id="loginEmail"
+                                        placeholder="name@example.com" required>
+
+                                    <label for="loginEmail">
+                                        Email Address
+                                    </label>
+
+                                    <div class="invalid-feedback">
+                                        Please enter a valid email.
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Password -->
+
+                                <div class="form-floating mb-3">
+
+                                    <input type="password" class="form-control" id="loginPassword"
+                                        placeholder="Password" minlength="8" required>
+
+                                    <label for="loginPassword">
+                                        Password
+                                    </label>
+
+                                    <div class="invalid-feedback">
+                                        Password must be at least 8 characters.
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Remember Me -->
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center mb-4">
+
+                                    <div class="form-check">
+
+                                        <input class="form-check-input" type="checkbox" id="rememberMe">
+
+                                        <label class="form-check-label" for="rememberMe">
+
+                                            Remember Me
+
+                                        </label>
+
+                                    </div>
+
+                                    <a href="#" class="text-decoration-none small">
+
+                                        Forgot Password?
+
+                                    </a>
+
+                                </div>
+
+
+                                <!-- Login Button -->
+
+                                <button type="submit" class="btn btn-primary w-100 submit-btn">
+
+                                    Login
+
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 2. REGISTRATION FORM -->
+
+        <section id="registration" class="mb-5">
+
+            <h2 class="section-heading text-center">
+                2. Registration Form
+            </h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-lg-9">
+
+                    <div class="card form-card shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3 class="text-center mb-4">
+                                Create Your Account
+                            </h3>
+
+                            <p class="text-center text-muted mb-4">
+                                Register to get started
+                            </p>
+
+                            <form class="needs-validation" id="registrationForm" novalidate>
+
+                                <div class="row g-3">
+
+
+                                    <!-- First Name -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="form-floating">
+
+                                            <input type="text" class="form-control" id="firstName"
+                                                placeholder="First Name" minlength="3" required>
+
+                                            <label for="firstName">
+                                                First Name
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Enter at least 3 characters.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Last Name -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="form-floating">
+
+                                            <input type="text" class="form-control" id="lastName"
+                                                placeholder="Last Name" required>
+
+                                            <label for="lastName">
+                                                Last Name
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Last name is required.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Email -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="form-floating">
+
+                                            <input type="email" class="form-control" id="registerEmail"
+                                                placeholder="Email" required>
+
+                                            <label for="registerEmail">
+                                                Email Address
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Enter a valid email.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Phone -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="input-group">
+
+                                            <span class="input-group-text">
+                                                +92
+                                            </span>
+
+                                            <input type="tel" class="form-control" id="phone" placeholder="3001234567"
+                                                pattern="[0-9]{10}" required>
+
+                                            <div class="invalid-feedback">
+                                                Enter 10 digits after +92.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Password -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="form-floating">
+
+                                            <input type="password" class="form-control" id="registerPassword"
+                                                placeholder="Password" minlength="8" required>
+
+                                            <label for="registerPassword">
+                                                Create Password
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Minimum 8 characters required.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Confirm Password -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="form-floating">
+
+                                            <input type="password" class="form-control" id="confirmPassword"
+                                                placeholder="Confirm Password" required>
+
+                                            <label for="confirmPassword">
+                                                Confirm Password
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Passwords do not match.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Gender -->
+
+                                    <div class="col-md-6">
+
+                                        <label class="form-label">
+                                            Gender
+                                        </label>
+
+                                        <div class="d-flex gap-4">
+
+                                            <div class="form-check">
+
+                                                <input class="form-check-input" type="radio" name="gender" id="male"
+                                                    value="Male" required>
+
+                                                <label class="form-check-label" for="male">
+
+                                                    Male
+
+                                                </label>
+
+                                            </div>
+
+                                            <div class="form-check">
+
+                                                <input class="form-check-input" type="radio" name="gender" id="female"
+                                                    value="Female">
+
+                                                <label class="form-check-label" for="female">
+
+                                                    Female
+
+                                                </label>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Date of Birth -->
+
+                                    <div class="col-md-6">
+
+                                        <label class="form-label">
+                                            Date of Birth
+                                        </label>
+
+                                        <input type="date" class="form-control" id="dob" required>
+
+                                        <div class="invalid-feedback">
+                                            Please select your date of birth.
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Course -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="form-floating">
+
+                                            <select class="form-select" id="course" required>
+
+                                                <option value="" selected disabled>
+                                                    Choose Course
+                                                </option>
+
+                                                <option value="MERN Stack">
+                                                    MERN Stack Development
+                                                </option>
+
+                                                <option value="AI/ML">
+                                                    Artificial Intelligence
+                                                </option>
+
+                                                <option value="Python">
+                                                    Python Programming
+                                                </option>
+
+                                                <option value="Flutter">
+                                                    Flutter Development
+                                                </option>
+
+                                            </select>
+
+                                            <label for="course">
+                                                Select Course
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Please select a course.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Education -->
+
+                                    <div class="col-md-6">
+
+                                        <div class="form-floating">
+
+                                            <select class="form-select" id="education" required>
+
+                                                <option value="" selected disabled>
+                                                    Choose Education
+                                                </option>
+
+                                                <option>Matric</option>
+                                                <option>Intermediate</option>
+                                                <option>Bachelor</option>
+                                                <option>Master</option>
+
+                                            </select>
+
+                                            <label for="education">
+                                                Education
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Please select your education.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Address -->
+
+                                    <div class="col-12">
+
+                                        <div class="form-floating">
+
+                                            <textarea class="form-control" id="address" placeholder="Address"
+                                                style="height: 100px" minlength="10" required></textarea>
+
+                                            <label for="address">
+                                                Complete Address
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                Enter at least 10 characters.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Newsletter Switch -->
+
+                                    <div class="col-12">
+
+                                        <div class="form-check form-switch">
+
+                                            <input class="form-check-input" type="checkbox" role="switch"
+                                                id="newsletter">
+
+                                            <label class="form-check-label" for="newsletter">
+
+                                                Receive email updates
+
+                                            </label>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Terms -->
+
+                                    <div class="col-12">
+
+                                        <div class="form-check">
+
+                                            <input class="form-check-input" type="checkbox" id="terms" required>
+
+                                            <label class="form-check-label" for="terms">
+
+                                                I agree to the Terms and Conditions.
+
+                                            </label>
+
+                                            <div class="invalid-feedback">
+                                                You must accept the terms.
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- Register Button -->
+
+                                    <div class="col-12">
+
+                                        <button type="submit" class="btn btn-success w-100 submit-btn">
+
+                                            Create Account
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. CONTACT FORM -->
+
+        <section id="contact" class="mb-5">
+
+            <h2 class="section-heading text-center">
+                3. Contact Form
+            </h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-lg-8">
+
+                    <div class="card form-card shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3 class="text-center mb-2">
+                                Get In Touch
+                            </h3>
+
+                            <p class="text-center text-muted mb-4">
+                                Send us your questions or feedback.
+                            </p>
+
+                            <form class="needs-validation" id="contactForm" novalidate>
+
+                                <!-- Name -->
+
+                                <div class="form-floating mb-3">
+
+                                    <input type="text" class="form-control" id="contactName" placeholder="Full Name"
+                                        required>
+
+                                    <label for="contactName">
+                                        Full Name
+                                    </label>
+
+                                    <div class="invalid-feedback">
+                                        Please enter your name.
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Email -->
+
+                                <div class="form-floating mb-3">
+
+                                    <input type="email" class="form-control" id="contactEmail" placeholder="Email"
+                                        required>
+
+                                    <label for="contactEmail">
+                                        Email Address
+                                    </label>
+
+                                    <div class="invalid-feedback">
+                                        Please enter a valid email.
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Subject -->
+
+                                <div class="form-floating mb-3">
+
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+
+                                    <label for="subject">
+                                        Subject
+                                    </label>
+
+                                    <div class="invalid-feedback">
+                                        Please enter a subject.
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Message -->
+
+                                <div class="form-floating mb-3">
+
+                                    <textarea class="form-control" id="contactMessage" placeholder="Message"
+                                        style="height: 150px" minlength="10" required></textarea>
+
+                                    <label for="contactMessage">
+                                        Your Message
+                                    </label>
+
+                                    <div class="invalid-feedback">
+                                        Message must contain at least 10 characters.
+                                    </div>
+
+                                </div>
+
+
+                                <!-- Submit -->
+
+                                <button type="submit" class="btn btn-primary w-100 submit-btn">
+
+                                    Send Message
+
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="project-footer text-center py-4">
+
+        <div class="container">
+
+            <h5>Xenoriq Labs</h5>
+
+            <p class="mb-1">
+                Building skills. Creating solutions. Growing continuously.
+            </p>
+
+            <small>
+                © 2026 Xenoriq Labs. All Rights Reserved.
+            </small>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FORM VALIDATION -->
+
+    <script>
+
+        // Registration Form Password Matching
+
+        const registrationForm = document.getElementById("registrationForm");
+
+        const password = document.getElementById("registerPassword");
+
+        const confirmPassword = document.getElementById("confirmPassword");
+
+
+        function checkPassword() {
+
+            if (confirmPassword.value !== password.value) {
+
+                confirmPassword.setCustomValidity(
+                    "Passwords do not match"
+                );
+
+            } else {
+
+                confirmPassword.setCustomValidity("");
+
+            }
+
+        }
+
+
+        password.addEventListener("input", checkPassword);
+
+        confirmPassword.addEventListener("input", checkPassword);
+
+
+        // Common Form Validation Function
+
+        function handleForm(formId, successMessage) {
+
+            const form = document.getElementById(formId);
+
+            form.addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                if (formId === "registrationForm") {
+                    checkPassword();
+                }
+
+                form.classList.add("was-validated");
+
+                if (!form.checkValidity()) {
+
+                    event.stopPropagation();
+
+                    return;
+
+                }
+
+                alert(successMessage);
+
+                form.reset();
+
+                form.classList.remove("was-validated");
+
+            });
+
+        }
+
+
+        // Login Form
+
+        handleForm(
+            "loginForm",
+            "Login form validated successfully!"
+        );
+
+
+        // Registration Form
+
+        handleForm(
+            "registrationForm",
+            "Registration form validated successfully!"
+        );
+
+
+        // Contact Form
+
+        handleForm(
+            "contactForm",
+            "Your contact form is valid and ready to submit!"
+        );
+
+    </script>
+
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
