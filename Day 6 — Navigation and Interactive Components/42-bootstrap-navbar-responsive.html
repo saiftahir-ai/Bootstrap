@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Navbar - Xenoriq Labs</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f4f6f9;
+        }
+
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .navbar .nav-link {
+            color: white;
+            margin: 0 8px;
+        }
+
+        .navbar .nav-link:hover {
+            color: #0d6efd;
+        }
+
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar .nav-link {
+                margin: 5px 0;
+            }
+
+            .navbar-nav {
+                padding-top: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Responsive Navbar Start -->
+
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+
+        <div class="container">
+
+            <!-- Brand -->
+            <a href="#" class="navbar-brand">
+                Xenoriq Labs 🚀
+            </a>
+
+            <!-- Navbar Toggler -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#responsiveNavbar"
+                aria-controls="responsiveNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Collapsible Menu -->
+            <div class="collapse navbar-collapse" id="responsiveNavbar">
+
+                <!-- Navigation Links -->
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Button -->
+                <a href="#" class="btn btn-primary ms-lg-3 mt-3 mt-lg-0">
+                    Get Started
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Responsive Navbar End -->
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="container">
+
+            <h1>Welcome to Xenoriq Labs</h1>
+
+            <p class="lead">
+                Building Modern Web Applications
+                and AI-Powered Solutions.
+            </p>
+
+            <button class="btn btn-primary btn-lg">
+                Explore Our Services
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Bootstrap JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
