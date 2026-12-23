@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Bootstrap Dropdowns</title>
+    <title>Bootstrap Collapse & Accordion</title>
 
     <!-- Bootstrap CSS -->
     <link
@@ -17,223 +17,298 @@
 
     <div class="container mt-5">
 
-        <h1 class="text-center mb-4">
-            Bootstrap Dropdowns
+        <h1 class="text-center mb-5">
+            Bootstrap Collapse & Accordion
         </h1>
 
-        <!-- 1. Basic Dropdown -->
-        <h3>1. Basic Dropdown</h3>
 
-        <div class="dropdown mb-5">
+        <!-- 1. Basic Collapse -->
+        <h3>1. Basic Collapse</h3>
 
-            <button
-                class="btn btn-primary dropdown-toggle"
-                type="button"
-                data-bs-toggle="dropdown"
-                aria-expanded="false">
+        <button
+            class="btn btn-primary mb-3"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#basicCollapse">
 
-                My Account
+            Show / Hide Content
 
-            </button>
+        </button>
 
-            <ul class="dropdown-menu">
+        <div class="collapse" id="basicCollapse">
 
-                <li>
-                    <a class="dropdown-item" href="#">Profile</a>
-                </li>
+            <div class="card card-body">
+                Welcome to Xenoriq Labs!
 
-                <li>
-                    <a class="dropdown-item" href="#">Settings</a>
-                </li>
-
-                <li>
-                    <a class="dropdown-item" href="#">Dashboard</a>
-                </li>
-
-                <li><hr class="dropdown-divider"></li>
-
-                <li>
-                    <a class="dropdown-item" href="#">Logout</a>
-                </li>
-
-            </ul>
+                We build modern websites and AI-powered applications.
+            </div>
 
         </div>
 
+        <hr class="my-5">
 
-        <!-- 2. Dropdown Header -->
-        <h3>2. Dropdown Header</h3>
 
-        <div class="dropdown mb-5">
+        <!-- 2. Initially Visible Content -->
+        <h3>2. Initially Visible Content</h3>
 
-            <button
-                class="btn btn-success dropdown-toggle"
-                type="button"
-                data-bs-toggle="dropdown">
+        <button
+            class="btn btn-success mb-3"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#visibleContent">
 
-                Courses
+            Toggle Content
 
-            </button>
+        </button>
 
-            <ul class="dropdown-menu">
+        <div class="collapse show" id="visibleContent">
 
-                <li>
-                    <h6 class="dropdown-header">
-                        Development Courses
-                    </h6>
-                </li>
-
-                <li>
-                    <a class="dropdown-item" href="#">HTML</a>
-                </li>
-
-                <li>
-                    <a class="dropdown-item" href="#">CSS</a>
-                </li>
-
-                <li>
-                    <a class="dropdown-item" href="#">Bootstrap</a>
-                </li>
-
-                <li>
-                    <a class="dropdown-item" href="#">JavaScript</a>
-                </li>
-
-            </ul>
+            <div class="alert alert-success">
+                This content is visible by default.
+            </div>
 
         </div>
 
-
-        <!-- 3. Active and Disabled Items -->
-        <h3>3. Active and Disabled Items</h3>
-
-        <div class="dropdown mb-5">
-
-            <button
-                class="btn btn-dark dropdown-toggle"
-                type="button"
-                data-bs-toggle="dropdown">
-
-                Select Option
-
-            </button>
-
-            <ul class="dropdown-menu">
-
-                <li>
-                    <a class="dropdown-item active" href="#">
-                        Active Item
-                    </a>
-                </li>
-
-                <li>
-                    <a class="dropdown-item" href="#">
-                        Normal Item
-                    </a>
-                </li>
-
-                <li>
-                    <a class="dropdown-item disabled" href="#">
-                        Disabled Item
-                    </a>
-                </li>
-
-            </ul>
-
-        </div>
+        <hr class="my-5">
 
 
-        <!-- 4. Dropup -->
-        <h3>4. Dropup</h3>
+        <!-- 3. Multiple Collapse -->
+        <h3>3. Multiple Collapse</h3>
 
-        <div class="dropup mb-5">
+        <button
+            class="btn btn-warning"
+            data-bs-toggle="collapse"
+            data-bs-target="#firstContent">
 
-            <button
-                class="btn btn-warning dropdown-toggle"
-                type="button"
-                data-bs-toggle="dropdown">
+            First Content
 
-                Dropup Menu
+        </button>
 
-            </button>
+        <button
+            class="btn btn-info"
+            data-bs-toggle="collapse"
+            data-bs-target="#secondContent">
 
-            <ul class="dropdown-menu">
+            Second Content
 
-                <li>
-                    <a class="dropdown-item" href="#">Option 1</a>
-                </li>
+        </button>
 
-                <li>
-                    <a class="dropdown-item" href="#">Option 2</a>
-                </li>
+        <div class="row mt-3">
 
-                <li>
-                    <a class="dropdown-item" href="#">Option 3</a>
-                </li>
+            <div class="col-md-6">
 
-            </ul>
+                <div class="collapse" id="firstContent">
+
+                    <div class="card card-body">
+                        This is the first collapsible content.
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="collapse" id="secondContent">
+
+                    <div class="card card-body">
+                        This is the second collapsible content.
+                    </div>
+
+                </div>
+
+            </div>
 
         </div>
 
+        <hr class="my-5">
 
-        <!-- 5. Dropend -->
-        <h3>5. Dropend</h3>
 
-        <div class="dropend mb-5">
+        <!-- 4. Basic Accordion -->
+        <h3>4. Basic Accordion</h3>
 
-            <button
-                class="btn btn-info dropdown-toggle"
-                type="button"
-                data-bs-toggle="dropdown">
+        <div class="accordion" id="basicAccordion">
 
-                Dropend Menu
+            <!-- Item 1 -->
+            <div class="accordion-item">
 
-            </button>
+                <h2 class="accordion-header">
 
-            <ul class="dropdown-menu">
+                    <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#itemOne">
 
-                <li>
-                    <a class="dropdown-item" href="#">Right Option 1</a>
-                </li>
+                        What is HTML?
 
-                <li>
-                    <a class="dropdown-item" href="#">Right Option 2</a>
-                </li>
+                    </button>
 
-            </ul>
+                </h2>
+
+                <div
+                    id="itemOne"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        HTML stands for HyperText Markup Language.
+                        It is used to structure web pages.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Item 2 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#itemTwo">
+
+                        What is CSS?
+
+                    </button>
+
+                </h2>
+
+                <div
+                    id="itemTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        CSS stands for Cascading Style Sheets.
+                        It is used to style HTML elements.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Item 3 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#itemThree">
+
+                        What is Bootstrap?
+
+                    </button>
+
+                </h2>
+
+                <div
+                    id="itemThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        Bootstrap is a CSS framework used
+                        to create responsive websites.
+
+                    </div>
+
+                </div>
+
+            </div>
 
         </div>
 
+        <hr class="my-5">
 
-        <!-- 6. Dropstart -->
-        <h3>6. Dropstart</h3>
 
-        <div class="dropstart mb-5">
+        <!-- 5. Flush Accordion -->
+        <h3>5. Flush Accordion</h3>
 
-            <button
-                class="btn btn-danger dropdown-toggle"
-                type="button"
-                data-bs-toggle="dropdown">
+        <div class="accordion accordion-flush" id="flushAccordion">
 
-                Dropstart Menu
+            <div class="accordion-item">
 
-            </button>
+                <h2 class="accordion-header">
 
-            <ul class="dropdown-menu">
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#flushOne">
 
-                <li>
-                    <a class="dropdown-item" href="#">Left Option 1</a>
-                </li>
+                        Our Services
 
-                <li>
-                    <a class="dropdown-item" href="#">Left Option 2</a>
-                </li>
+                    </button>
 
-            </ul>
+                </h2>
+
+                <div
+                    id="flushOne"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#flushAccordion">
+
+                    <div class="accordion-body">
+
+                        Web Development, AI/ML Integration,
+                        MERN Stack and Software Solutions.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#flushTwo">
+
+                        Our Courses
+
+                    </button>
+
+                </h2>
+
+                <div
+                    id="flushTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#flushAccordion">
+
+                    <div class="accordion-body">
+
+                        HTML, CSS, Bootstrap, JavaScript,
+                        Python and C++.
+
+                    </div>
+
+                </div>
+
+            </div>
 
         </div>
 
     </div>
+
 
     <!-- Bootstrap JavaScript Bundle -->
     <script
