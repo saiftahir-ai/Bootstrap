@@ -40,6 +40,220 @@
 
         <hr class="my-5">
 
+        <!-- 2. Initially Visible Content -->
+        <h3>2. Initially Visible Content</h3>
+
+        <button class="btn btn-success mb-3" type="button" data-bs-toggle="collapse" data-bs-target="#visibleContent">
+
+            Toggle Content
+
+        </button>
+
+        <div class="collapse show" id="visibleContent">
+
+            <div class="alert alert-success">
+                This content is visible by default.
+            </div>
+
+        </div>
+
+        <hr class="my-5">
+
+        <!-- 3. Multiple Collapse -->
+        <h3>3. Multiple Collapse</h3>
+
+        <button class="btn btn-warning" data-bs-toggle="collapse" data-bs-target="#firstContent">
+
+            First Content
+
+        </button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#secondContent">
+
+            Second Content
+
+        </button>
+
+        <div class="row mt-3">
+
+            <div class="col-md-6">
+
+                <div class="collapse" id="firstContent">
+
+                    <div class="card card-body">
+                        This is the first collapsible content.
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="collapse" id="secondContent">
+
+                    <div class="card card-body">
+                        This is the second collapsible content.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="my-5">
+
+        <!-- 4. Basic Accordion -->
+        <h3>4. Basic Accordion</h3>
+
+        <div class="accordion" id="basicAccordion">
+
+            <!-- Item 1 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#itemOne">
+
+                        What is HTML ?
+
+                    </button>
+
+                </h2>
+
+
+                <div class="accordion-collapse collapse show" id="itemOne" data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+                        HTML stands for HyperText Markup Language.
+                        It is used to structure web pages.
+                    </div>
+                </div>
+
+
+            </div>
+
+
+            <!-- Item 2 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#itemTwo">
+
+                        What is CSS?
+
+                    </button>
+
+                </h2>
+
+                <div id="itemTwo" class="accordion-collapse collapse" data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        CSS stands for Cascading Style Sheets.
+                        It is used to style HTML elements.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Item 3 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#itemThree">
+
+                        What is Bootstrap?
+
+                    </button>
+
+                </h2>
+
+                <div id="itemThree" class="accordion-collapse collapse" data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        Bootstrap is a CSS framework used
+                        to create responsive websites.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="my-5">
+
+        <!-- 5. Flush Accordion -->
+        <h3>5. Flush Accordion</h3>
+
+        <div class="accordion accordion-flush" id="flushAccordion">
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#flushOne">
+
+                        Our Services
+
+                    </button>
+
+                </h2>
+
+                <div id="flushOne" class="accordion-collapse collapse" data-bs-parent="#flushAccordion">
+
+                    <div class="accordion-body">
+
+                        Web Development, AI/ML Integration,
+                        MERN Stack and Software Solutions.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#flushTwo">
+
+                        Our Courses
+
+                    </button>
+
+                </h2>
+
+                <div id="flushTwo" class="accordion-collapse collapse" data-bs-parent="#flushAccordion">
+
+                    <div class="accordion-body">
+
+                        HTML, CSS, Bootstrap, JavaScript,
+                        Python and C++.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
 
     </div>
 
