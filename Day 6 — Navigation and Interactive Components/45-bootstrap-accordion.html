@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap Accordion</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h1 class="text-center mb-5">
+            Bootstrap Accordion
+        </h1>
+
+
+        <!-- 1. Basic Accordion -->
+
+        <h3 class="mb-3">1. Basic Accordion</h3>
+
+        <div class="accordion" id="basicAccordion">
+
+            <!-- Item 1 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#basicOne">
+
+                        What is HTML?
+
+                    </button>
+
+                </h2>
+
+                <div id="basicOne" class="accordion-collapse collapse show" data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        HTML stands for HyperText Markup Language.
+                        It is used to structure web pages.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Item 2 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#basicTwo">
+
+                        What is CSS?
+
+                    </button>
+
+                </h2>
+
+                <div id="basicTwo" class="accordion-collapse collapse" data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        CSS stands for Cascading Style Sheets.
+                        It is used to style HTML elements.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Item 3 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#basicThree">
+
+                        What is Bootstrap?
+
+                    </button>
+
+                </h2>
+
+                <div id="basicThree" class="accordion-collapse collapse" data-bs-parent="#basicAccordion">
+
+                    <div class="accordion-body">
+
+                        Bootstrap is a CSS framework used
+                        to create responsive websites.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr class="my-5">
+
+
+        <!-- 2. Multiple Items Open -->
+
+        <h3 class="mb-3">2. Multiple Items Open</h3>
+
+        <div class="accordion" id="multipleAccordion">
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#multipleOne">
+
+                        Web Development
+
+                    </button>
+
+                </h2>
+
+                <div id="multipleOne" class="accordion-collapse collapse show">
+
+                    <div class="accordion-body">
+
+                        Learn HTML, CSS, Bootstrap and JavaScript.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#multipleTwo">
+
+                        Backend Development
+
+                    </button>
+
+                </h2>
+
+                <div id="multipleTwo" class="accordion-collapse collapse">
+
+                    <div class="accordion-body">
+
+                        Learn Node.js, Express.js and MongoDB.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#multipleThree">
+
+                        AI & Machine Learning
+
+                    </button>
+
+                </h2>
+
+                <div id="multipleThree" class="accordion-collapse collapse">
+
+                    <div class="accordion-body">
+
+                        Learn Python, Machine Learning and AI.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr class="my-5">
+
+
+        <!-- 3. FAQ Section -->
+
+        <section class="mb-5">
+
+            <h2 class="text-center mb-2">
+                Frequently Asked Questions
+            </h2>
+
+            <p class="text-center text-muted mb-4">
+                Find answers to common questions about Xenoriq Labs.
+            </p>
+
+
+            <div class="accordion" id="faqAccordion">
+
+
+                <!-- FAQ 1 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faqOne">
+
+                            What is Xenoriq Labs?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            Xenoriq Labs is a software company
+                            focused on web development,
+                            modern software and AI solutions.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 2 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faqTwo">
+
+                            Which services do you provide?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            We focus on Full Stack Development,
+                            MERN Stack, AI/ML Integration
+                            and software solutions.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 3 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faqThree">
+
+                            Which technologies do you use?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            HTML, CSS, Bootstrap, JavaScript,
+                            React, Node.js, Python and AI/ML.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 4 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faqFour">
+
+                            Do you offer development courses?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            We share programming learning
+                            resources and technology-focused
+                            educational content.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 5 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faqFive">
+
+                            How can I contact you?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faqFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            Visit our website:
+                            www.xenoriqlabs.com
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 4. Flush Accordion -->
+
+        <h3 class="mb-3">4. Flush Accordion</h3>
+
+        <div class="accordion accordion-flush" id="flushAccordion">
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#flushOne">
+
+                        Our Projects
+
+                    </button>
+
+                </h2>
+
+                <div id="flushOne" class="accordion-collapse collapse" data-bs-parent="#flushAccordion">
+
+                    <div class="accordion-body">
+
+                        Explore our web development and
+                        software projects.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#flushTwo">
+
+                        Our Team
+
+                    </button>
+
+                </h2>
+
+                <div id="flushTwo" class="accordion-collapse collapse" data-bs-parent="#flushAccordion">
+
+                    <div class="accordion-body">
+
+                        Meet our software development team.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
