@@ -1,228 +1,87 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Bootstrap Collapse & Accordion</title>
+    <title>Bootstrap Modal</title>
 
     <!-- Bootstrap CSS -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-    >
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
 </head>
+
 <body>
 
     <div class="container mt-5">
 
         <h1 class="text-center mb-5">
-            Bootstrap Collapse & Accordion
+            Bootstrap Modal
         </h1>
 
 
-        <!-- 1. Basic Collapse -->
-        <h3>1. Basic Collapse</h3>
+        <!-- 1. Basic Modal -->
 
-        <button
-            class="btn btn-primary mb-3"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#basicCollapse">
+        <h3>1. Basic Modal</h3>
 
-            Show / Hide Content
+        <button class="btn btn-primary mb-4" data-bs-toggle="modal" data-bs-target="#basicModal">
+
+            Open Basic Modal
 
         </button>
 
-        <div class="collapse" id="basicCollapse">
 
-            <div class="card card-body">
-                Welcome to Xenoriq Labs!
+        <div class="modal fade" id="basicModal" tabindex="-1">
 
-                We build modern websites and AI-powered applications.
-            </div>
+            <div class="modal-dialog">
 
-        </div>
-
-        <hr class="my-5">
+                <div class="modal-content">
 
 
-        <!-- 2. Initially Visible Content -->
-        <h3>2. Initially Visible Content</h3>
+                    <!-- Modal Header -->
 
-        <button
-            class="btn btn-success mb-3"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#visibleContent">
+                    <div class="modal-header">
 
-            Toggle Content
+                        <h5 class="modal-title">
+                            Welcome to Xenoriq Labs
+                        </h5>
 
-        </button>
-
-        <div class="collapse show" id="visibleContent">
-
-            <div class="alert alert-success">
-                This content is visible by default.
-            </div>
-
-        </div>
-
-        <hr class="my-5">
-
-
-        <!-- 3. Multiple Collapse -->
-        <h3>3. Multiple Collapse</h3>
-
-        <button
-            class="btn btn-warning"
-            data-bs-toggle="collapse"
-            data-bs-target="#firstContent">
-
-            First Content
-
-        </button>
-
-        <button
-            class="btn btn-info"
-            data-bs-toggle="collapse"
-            data-bs-target="#secondContent">
-
-            Second Content
-
-        </button>
-
-        <div class="row mt-3">
-
-            <div class="col-md-6">
-
-                <div class="collapse" id="firstContent">
-
-                    <div class="card card-body">
-                        This is the first collapsible content.
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6">
-
-                <div class="collapse" id="secondContent">
-
-                    <div class="card card-body">
-                        This is the second collapsible content.
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <hr class="my-5">
-
-
-        <!-- 4. Basic Accordion -->
-        <h3>4. Basic Accordion</h3>
-
-        <div class="accordion" id="basicAccordion">
-
-            <!-- Item 1 -->
-            <div class="accordion-item">
-
-                <h2 class="accordion-header">
-
-                    <button
-                        class="accordion-button"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#itemOne">
-
-                        What is HTML?
-
-                    </button>
-
-                </h2>
-
-                <div
-                    id="itemOne"
-                    class="accordion-collapse collapse show"
-                    data-bs-parent="#basicAccordion">
-
-                    <div class="accordion-body">
-
-                        HTML stands for HyperText Markup Language.
-                        It is used to structure web pages.
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
+                        </button>
 
                     </div>
 
-                </div>
 
-            </div>
+                    <!-- Modal Body -->
 
+                    <div class="modal-body">
 
-            <!-- Item 2 -->
-            <div class="accordion-item">
+                        This is a basic Bootstrap modal.
 
-                <h2 class="accordion-header">
-
-                    <button
-                        class="accordion-button collapsed"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#itemTwo">
-
-                        What is CSS?
-
-                    </button>
-
-                </h2>
-
-                <div
-                    id="itemTwo"
-                    class="accordion-collapse collapse"
-                    data-bs-parent="#basicAccordion">
-
-                    <div class="accordion-body">
-
-                        CSS stands for Cascading Style Sheets.
-                        It is used to style HTML elements.
+                        You can display text, images,
+                        forms and other content here.
 
                     </div>
 
-                </div>
 
-            </div>
+                    <!-- Modal Footer -->
 
+                    <div class="modal-footer">
 
-            <!-- Item 3 -->
-            <div class="accordion-item">
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">
 
-                <h2 class="accordion-header">
+                            Close
 
-                    <button
-                        class="accordion-button collapsed"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#itemThree">
+                        </button>
 
-                        What is Bootstrap?
+                        <button class="btn btn-primary">
 
-                    </button>
+                            Continue
 
-                </h2>
-
-                <div
-                    id="itemThree"
-                    class="accordion-collapse collapse"
-                    data-bs-parent="#basicAccordion">
-
-                    <div class="accordion-body">
-
-                        Bootstrap is a CSS framework used
-                        to create responsive websites.
+                        </button>
 
                     </div>
 
@@ -232,39 +91,96 @@
 
         </div>
 
+
         <hr class="my-5">
 
 
-        <!-- 5. Flush Accordion -->
-        <h3>5. Flush Accordion</h3>
+        <!-- 2. Login Modal -->
 
-        <div class="accordion accordion-flush" id="flushAccordion">
+        <h3>2. Login Modal</h3>
 
-            <div class="accordion-item">
+        <button class="btn btn-success mb-4" data-bs-toggle="modal" data-bs-target="#loginModal">
 
-                <h2 class="accordion-header">
+            Login
 
-                    <button
-                        class="accordion-button collapsed"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#flushOne">
+        </button>
 
-                        Our Services
 
-                    </button>
+        <div class="modal fade" id="loginModal" tabindex="-1">
 
-                </h2>
+            <div class="modal-dialog">
 
-                <div
-                    id="flushOne"
-                    class="accordion-collapse collapse"
-                    data-bs-parent="#flushAccordion">
+                <div class="modal-content">
 
-                    <div class="accordion-body">
 
-                        Web Development, AI/ML Integration,
-                        MERN Stack and Software Solutions.
+                    <div class="modal-header">
+
+                        <h5 class="modal-title">
+                            User Login
+                        </h5>
+
+                        <button class="btn-close" data-bs-dismiss="modal">
+                        </button>
+
+                    </div>
+
+
+                    <div class="modal-body">
+
+                        <form>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Email Address
+                                </label>
+
+                                <input type="email" class="form-control" placeholder="Enter your email">
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Password
+                                </label>
+
+                                <input type="password" class="form-control" placeholder="Enter password">
+
+                            </div>
+
+
+                            <div class="form-check">
+
+                                <input type="checkbox" class="form-check-input" id="rememberMe">
+
+                                <label class="form-check-label" for="rememberMe">
+
+                                    Remember Me
+
+                                </label>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+                    <div class="modal-footer">
+
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+
+                            Close
+
+                        </button>
+
+                        <button class="btn btn-success">
+
+                            Login
+
+                        </button>
 
                     </div>
 
@@ -272,32 +188,383 @@
 
             </div>
 
+        </div>
 
-            <div class="accordion-item">
 
-                <h2 class="accordion-header">
+        <hr class="my-5">
 
-                    <button
-                        class="accordion-button collapsed"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#flushTwo">
 
-                        Our Courses
+        <!-- 3. Registration Modal -->
 
-                    </button>
+        <h3>3. Registration Modal</h3>
 
-                </h2>
+        <button class="btn btn-info mb-4" data-bs-toggle="modal" data-bs-target="#registerModal">
 
-                <div
-                    id="flushTwo"
-                    class="accordion-collapse collapse"
-                    data-bs-parent="#flushAccordion">
+            Register Now
 
-                    <div class="accordion-body">
+        </button>
 
-                        HTML, CSS, Bootstrap, JavaScript,
-                        Python and C++.
+
+        <div class="modal fade" id="registerModal" tabindex="-1">
+
+            <div class="modal-dialog">
+
+                <div class="modal-content">
+
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title">
+                            Create Account
+                        </h5>
+
+                        <button class="btn-close" data-bs-dismiss="modal">
+                        </button>
+
+                    </div>
+
+
+                    <div class="modal-body">
+
+                        <form>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Full Name
+                                </label>
+
+                                <input type="text" class="form-control" placeholder="Enter full name">
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Email
+                                </label>
+
+                                <input type="email" class="form-control" placeholder="Enter email">
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Password
+                                </label>
+
+                                <input type="password" class="form-control" placeholder="Create password">
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Confirm Password
+                                </label>
+
+                                <input type="password" class="form-control" placeholder="Confirm password">
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+                    <div class="modal-footer">
+
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+
+                            Cancel
+
+                        </button>
+
+                        <button class="btn btn-info">
+
+                            Create Account
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr class="my-5">
+
+
+        <!-- 4. Small Modal -->
+
+        <h3>4. Small Modal</h3>
+
+        <button class="btn btn-warning mb-4" data-bs-toggle="modal" data-bs-target="#smallModal">
+
+            Small Modal
+
+        </button>
+
+
+        <div class="modal fade" id="smallModal" tabindex="-1">
+
+            <div class="modal-dialog modal-sm">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title">
+                            Small Modal
+                        </h5>
+
+                        <button class="btn-close" data-bs-dismiss="modal">
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+
+                        This is a small modal.
+
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+
+                            Close
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr class="my-5">
+
+
+        <!-- 5. Large Modal -->
+
+        <h3>5. Large Modal</h3>
+
+        <button class="btn btn-danger mb-4" data-bs-toggle="modal" data-bs-target="#largeModal">
+
+            Large Modal
+
+        </button>
+
+
+        <div class="modal fade" id="largeModal" tabindex="-1">
+
+            <div class="modal-dialog modal-lg">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title">
+                            Large Modal
+                        </h5>
+
+                        <button class="btn-close" data-bs-dismiss="modal">
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+
+                        <h4>About Xenoriq Labs</h4>
+
+                        <p>
+                            Xenoriq Labs focuses on modern
+                            web applications, full-stack
+                            development and AI solutions.
+                        </p>
+
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+
+                            Close
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr class="my-5">
+
+
+        <!-- 6. Extra Large Modal -->
+
+        <h3>6. Extra Large Modal</h3>
+
+        <button class="btn btn-dark mb-4" data-bs-toggle="modal" data-bs-target="#extraLargeModal">
+
+            Extra Large Modal
+
+        </button>
+
+
+        <div class="modal fade" id="extraLargeModal" tabindex="-1">
+
+            <div class="modal-dialog modal-xl">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title">
+                            Extra Large Modal
+                        </h5>
+
+                        <button class="btn-close" data-bs-dismiss="modal">
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+
+                        <h4>Our Development Services</h4>
+
+                        <div class="row">
+
+                            <div class="col-md-4">
+
+                                <div class="card p-3">
+
+                                    <h5>Web Development</h5>
+
+                                    <p>
+                                        Modern website solutions.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-4">
+
+                                <div class="card p-3">
+
+                                    <h5>AI & ML</h5>
+
+                                    <p>
+                                        AI-powered applications.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-4">
+
+                                <div class="card p-3">
+
+                                    <h5>MERN Stack</h5>
+
+                                    <p>
+                                        Full-stack development.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+
+                            Close
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr class="my-5">
+
+
+        <!-- 7. Fullscreen Modal -->
+
+        <h3>7. Fullscreen Modal</h3>
+
+        <button class="btn btn-primary mb-5" data-bs-toggle="modal" data-bs-target="#fullscreenModal">
+
+            Fullscreen Modal
+
+        </button>
+
+
+        <div class="modal fade" id="fullscreenModal" tabindex="-1">
+
+            <div class="modal-dialog modal-fullscreen">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title">
+                            Fullscreen Modal
+                        </h5>
+
+                        <button class="btn-close" data-bs-dismiss="modal">
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+
+                        <h2 class="text-center mt-5">
+                            Welcome to Xenoriq Labs
+                        </h2>
+
+                        <p class="text-center">
+                            This modal covers the entire screen.
+                        </p>
+
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button class="btn btn-danger" data-bs-dismiss="modal">
+
+                            Close Fullscreen
+
+                        </button>
 
                     </div>
 
@@ -311,9 +578,10 @@
 
 
     <!-- Bootstrap JavaScript Bundle -->
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
     </script>
 
 </body>
+
 </html>
